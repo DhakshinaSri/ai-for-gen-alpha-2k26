@@ -12,6 +12,7 @@ import ContactStrip from "@/components/sections/ContactStrip";
 import DeviceNote from "@/components/sections/DeviceNote";
 import CertificateSection from "@/components/sections/Certificate";
 import PresentedBy from "@/components/sections/PresentedBy";
+import AIToolsSection from "@/components/sections/AIToolsSection";
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
       <main className="pt-10 overflow-x-hidden">
         <Hero />
         <PresentedBy />
+        <AIToolsSection />
         <Highlights />
         <GainSection />
         <DeviceNote />
