@@ -14,6 +14,8 @@ import CertificateSection from "@/components/sections/Certificate";
 import PresentedBy from "@/components/sections/PresentedBy";
 import AIToolsSection from "@/components/sections/AIToolsSection";
 
+import { Analytics } from "@vercel/analytics/react";
+
 export default function App() {
   return (
     <>
@@ -33,8 +35,11 @@ export default function App() {
         <RegisterSection />
         <LimitedSeat />
       </main>
+
       <FloatingContact />
       <ContactStrip />
+
+      <Analytics />
     </>
   );
 }
